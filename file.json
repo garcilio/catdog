@@ -1,0 +1,57 @@
+[
+  {
+    "nome": "Bolinhas",
+    "especie": "Cão",
+    "dataNascimento": "15/05/2020",
+    "gostos": "Lama, biscoitos, jardins, bebés, manteiga de amendoim",
+    "adotado": "",
+    "imagem": "https://images.unsplash.com/photo-1552053831-71594a27632d?w=500"
+  },
+  {
+    "nome": "Tareco",
+    "especie": "Gato",
+    "dataNascimento": "10/08/2021",
+    "gostos": "Atenção, amor, conforto, peixe",
+    "criação": "",
+    "imagem": "https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?w=500"
+  },
+  {
+    "nome": "Luna",
+    "especie": "Cão",
+    "dataNascimento": "22/11/2019",
+    "gostos": "Brincadeiras, interação social, cenouras",
+    "imagem": "https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?w=500"
+  },
+
+  {
+    "nome": "Kika",
+    "especie": "Cão",
+    "dataNascimento": "22/07/2020",
+    "gostos": "Dormir, passear, biscoitos, donos",
+    "imagem": "https://images.unsplash.com/photo-1504826260979-242151ee45b7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+
+  {
+    "nome": "Xana",
+    "especie": "Gato",
+    "dataNascimento": "12/10/2016",
+    "gostos": "Aranhas, ratos, teias",
+    "imagem": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1143&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+
+  {
+    "nome": "Spiker",
+    "especie": "Cão",
+    "dataNascimento": "25/07/2024",
+    "gostos": "Netflix and chill",
+    "imagem": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+
+  {
+    "nome": "Félix",
+    "especie": "Gato",
+    "dataNascimento": "16/10/2024",
+    "gostos": "Fazer mal",
+    "imagem": "https://images.unsplash.com/photo-1761079329550-8d91baffde00?q=80&w=656&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  }
+]

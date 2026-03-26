@@ -1,0 +1,22 @@
+li .border {
+    transition: all 0.3s ease;
+}
+
+li .border:hover {
+    transform: scale(1.01);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    border-color: #dee2e6 !important;
+}
+
+/* Remove o vh-100 do body se tiveres muitos animais para permitir scroll */
+body {
+    min-height: 100vh;
+    padding: 2rem 0;
+}
+
+.card-animal {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    border: none !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
